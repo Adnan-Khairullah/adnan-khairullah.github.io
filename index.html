@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adnan Khairullah, data science student and developer</title>
+  <meta name="description" content="Third-year computer science (data science) student in Mumbai. See CashFlow, an expense approval app for construction teams, and a quantum fraud detection project.">
+  <link rel="canonical" href="https://adnan-khairullah.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adnan Khairullah">
+  <meta property="og:description" content="I build software that makes money decisions easy to check.">
+  <meta property="og:url" content="https://adnan-khairullah.github.io/">
+  <meta property="og:image" content="https://adnan-khairullah.github.io/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="name" href="#main">Adnan Khairullah</a>
+    <nav aria-label="Main">
+      <a href="#cashflow">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" hidden>Dark</button>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <h1>I build software that makes money decisions easy to check.</h1>
+        <p class="lede">One of my projects gives construction site bills a clear path to approval. Another looks for card fraud with quantum models, and sends the doubtful cases to a person.</p>
+        <p class="actions">
+          <a class="button" href="assets/Adnan-Khairullah-Resume.pdf" download>Download résumé</a>
+          <a href="#cashflow">See the projects</a>
+        </p>
+      </div>
+      <div class="book">
+        <div class="slip">
+          <dl>
+            <div><dt>Name</dt><dd>Adnan Khairullah</dd></div>
+            <div><dt>Studying</dt><dd>B.Tech, Computer Science (Data Science), third year</dd></div>
+            <div><dt>College</dt><dd>Dwarkadas J. Sanghvi College of Engineering, Mumbai</dd></div>
+            <div><dt>CGPA</dt><dd>8.7</dd></div>
+            <div><dt>Works in</dt><dd>Python, JavaScript, scikit-learn, Node.js, Qiskit</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet pink" id="cashflow">
+      <div class="wrap">
+        <div class="intro">
+          <h2>CashFlow: every bill gets checked twice</h2>
+          <p>On a construction site, workers buy materials and wait to be paid back. Bills get lost, paid twice, or argued about weeks later. CashFlow gives each bill one path that everyone can see.</p>
+        </div>
+
+        <h3>Follow one ₹560 bill</h3>
+        <div class="journey">
+          <ol class="steps">
+            <li><button type="button" aria-pressed="true" aria-controls="bill-1"><b>Ravi sends it from his phone</b><span>The worker takes a photo and enters the amount. The bill now waits with his contractor.</span></button></li>
+            <li><button type="button" aria-pressed="false" aria-controls="bill-2"><b>His contractor checks it</b><span>Suresh reviews bills from his own workers, and approves or rejects each one.</span></button></li>
+            <li><button type="button" aria-pressed="false" aria-controls="bill-3"><b>The company head approves it</b><span>Asha sees every contractor's bills and gives the final yes.</span></button></li>
+            <li><button type="button" aria-pressed="false" aria-controls="bill-4"><b>Ravi is owed ₹560 more</b><span>His balance goes from ₹3,850 to ₹4,410. He can use the app in Hindi, Marathi or English.</span></button></li>
+          </ol>
+          <div class="stage" aria-live="polite">
+            <figure id="bill-1" class="phone">
+              <img class="on-light" src="assets/bill-1-light.webp" width="780" height="1560" alt="Ravi's phone. The ₹560 tempo fare bill is marked With contractor, and he is owed ₹3,850.">
+              <img class="on-dark" src="assets/bill-1-dark.webp" width="780" height="1560" loading="lazy" alt="Ravi's phone. The ₹560 tempo fare bill is marked With contractor, and he is owed ₹3,850.">
+            </figure>
+            <figure id="bill-2" class="phone">
+              <img class="on-light" src="assets/bill-2-light.webp" width="780" height="1560" loading="lazy" alt="The contractor's phone, showing the same bill with Approve and Reject buttons.">
+              <img class="on-dark" src="assets/bill-2-dark.webp" width="780" height="1560" loading="lazy" alt="The contractor's phone, showing the same bill with Approve and Reject buttons.">
+            </figure>
+            <figure id="bill-3" class="screen">
+              <picture class="on-light">
+                <source media="(max-width: 640px)" srcset="assets/bill-3-light-phone.webp" width="780" height="1560">
+                <img src="assets/bill-3-light.webp" width="1888" height="1216" loading="lazy" alt="The company head's dashboard. The bill is marked With company head and has an Approve button.">
+              </picture>
+              <picture class="on-dark">
+                <source media="(max-width: 640px)" srcset="assets/bill-3-dark-phone.webp" width="780" height="1560">
+                <img src="assets/bill-3-dark.webp" width="1888" height="1216" loading="lazy" alt="The company head's dashboard. The bill is marked With company head and has an Approve button.">
+              </picture>
+            </figure>
+            <figure id="bill-4" class="phone">
+              <img class="on-light" src="assets/bill-4-light.webp" width="780" height="1560" loading="lazy" alt="Ravi's phone in Hindi. The bill is approved and he is now owed ₹4,410.">
+              <img class="on-dark" src="assets/bill-4-dark.webp" width="780" height="1560" loading="lazy" alt="Ravi's phone in Hindi. The bill is approved and he is now owed ₹4,410.">
+            </figure>
+          </div>
+        </div>
+        <p class="note">These are screens from the real app, filled with sample people and bills.</p>
+
+        <div class="facts">
+          <div>
+            <h3>Keeping the money right</h3>
+            <p>Final approval updates the bill, the payment record, the worker's balance and the audit log inside one database function. They all change together, or none of them do.</p>
+          </div>
+          <div>
+            <h3>Built with</h3>
+            <p>JavaScript, Node.js and Express, with PostgreSQL on Supabase. It runs on Vercel.</p>
+            <p class="links"><a href="https://github.com/Adnan-Khairullah/cashflow-app">CashFlow code on GitHub</a> <a href="https://cashflow-app-five-tau.vercel.app">Open the app (needs an account)</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet yellow" id="fraud">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Can a quantum model help catch card fraud?</h2>
+          <p>My team trained two kinds of quantum model on the PennyLane and Qiskit simulators. We then added a step that scores how far each prediction can be trusted, so the risky ones go to a person instead of being decided automatically.</p>
+        </div>
+
+        <h3 id="grid-title">Where 500 test transactions went</h3>
+        <svg class="grid" viewBox="0 0 55 10" role="img" aria-labelledby="grid-title" aria-describedby="grid-table">
+          <defs>
+            <pattern id="cells" width="1" height="1" patternUnits="userSpaceOnUse"><rect x=".08" y=".08" width=".84" height=".84" rx=".14" fill="#fff"/></pattern>
+            <mask id="cut"><rect width="55" height="10" fill="url(#cells)"/></mask>
+          </defs>
+          <g mask="url(#cut)">
+            <!-- One square per transaction, filled top to bottom. Approve: 421 genuine, 9 fraud -->
+            <path class="ok" d="M0 0H43V1H42V10H0Z"/><path class="fraud" d="M42 1h1v9h-1z"/>
+            <!-- Monitor or verify: 22 genuine, 1 fraud -->
+            <path class="watch" d="M45 0h3v2h-1v8h-2z"/><path class="fraud" d="M47 2h1v1h-1z"/>
+            <!-- Manual review: 5 genuine, 42 fraud -->
+            <path class="review" d="M50 0h1v5h-1z"/><path class="fraud" d="M50 5h1V0h4v7h-1v3h-4z"/>
+          </g>
+        </svg>
+        <div class="results">
+          <table id="grid-table">
+            <thead><tr><th scope="col">Decision</th><th scope="col">Transactions</th><th scope="col">Actual frauds</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><i class="ok"></i>Approve</th><td>430</td><td>9</td></tr>
+              <tr><th scope="row"><i class="watch"></i>Monitor or verify</th><td>23</td><td>1</td></tr>
+              <tr><th scope="row"><i class="review"></i>Send to a person</th><td>47</td><td>42</td></tr>
+            </tbody>
+          </table>
+          <p><i class="fraud"></i>These squares are real frauds. 42 of the 52 were sent to a person and 9 slipped through. We put far more fraud in this test than the 0.17% in the full data, so there was enough to measure.</p>
+        </div>
+
+        <div class="facts">
+          <div>
+            <h3>What worked, and what didn't</h3>
+            <p>The quantum kernel model averaged 0.88 over five runs. The trained quantum circuit averaged 0.48 and missed most frauds, so combining the two barely helped.</p>
+            <svg class="runs" viewBox="0 0 400 128" role="img" aria-label="PR-AUC in five runs. Quantum kernel: 0.84 to 0.90. Trained circuit: 0.44 to 0.53. Random guessing would score about 0.10.">
+              <g class="axis"><path d="M10 100H390"/><path class="guess" d="M49.5 18V100"/></g>
+              <text x="10" y="120">0</text><text x="390" y="120" text-anchor="end">1 is perfect</text><text x="55" y="14">Guessing</text>
+              <text x="250" y="42" text-anchor="end">Quantum kernel</text><text x="160" y="80" text-anchor="end">Trained circuit</text>
+              <g class="dots">
+                <circle cx="351.3" cy="37" r="6"/><circle cx="328.9" cy="37" r="6"/><circle cx="345.6" cy="37" r="6"/><circle cx="342.2" cy="37" r="6"/><circle cx="352.7" cy="37" r="6"/>
+                <circle cx="197.7" cy="75" r="6"/><circle cx="176.3" cy="75" r="6"/><circle cx="177.9" cy="75" r="6"/><circle cx="211.1" cy="75" r="6"/><circle cx="189.6" cy="75" r="6"/>
+              </g>
+            </svg>
+            <p class="note">Each dot is one run on credit card data in PennyLane. The score is PR-AUC, which suits rare events like fraud.</p>
+          </div>
+          <div>
+            <h3>The team</h3>
+            <p>A fifth-semester project with Kashish Rathod, Eesha Patel and Meet Parmar, guided by Dr. Kriti Srivastava.</p>
+            <h3>Built with</h3>
+            <p>Python, PennyLane, Qiskit, scikit-learn and KernelSHAP.</p>
+            <p class="links"><a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection">Fraud project code on GitHub</a> <a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection/blob/main/docs/Technical_Report_Sem_V.pdf">Read the technical report</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap more">
+      <h2>Also built</h2>
+      <div class="facts">
+        <div>
+          <h3>Re:Learn</h3>
+          <p>An AI physics tutor made for a hackathon. It works out which idea a student has misunderstood, explains it, then checks that it's fixed before moving on. Teachers see which mistakes the class shares.</p>
+        </div>
+        <div>
+          <h3>AirIQ</h3>
+          <p>A random forest model that predicts the air quality category from pollutant readings, trained on a public Kaggle dataset.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about">
+      <h2>About me</h2>
+      <div class="columns">
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li><b>B.Tech, Computer Science (Data Science)</b>Dwarkadas J. Sanghvi College of Engineering, Mumbai. CGPA 8.7, currently in third year.</li>
+            <li><b>Higher Secondary, 2024</b>Khar Education Society, Mumbai. MHT-CET 97.05 percentile.</li>
+            <li><b>ICSE, 2022</b>St. Mary's School, Mumbai. 91%.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <ul>
+            <li><b>Languages</b>Python, Java, C, JavaScript</li>
+            <li><b>Machine learning and data</b>pandas, NumPy, scikit-learn, matplotlib, seaborn, Qiskit, SHAP</li>
+            <li><b>Web</b>Node.js, Express, React, MongoDB, Supabase, REST APIs</li>
+            <li><b>Tools</b>Git, GitHub, Jupyter, Google Colab, Streamlit</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outside class</h3>
+          <ul>
+            <li><b>Immaculata, core logistics committee</b>Helped run a multi-day college fest with more than 1,000 people.</li>
+            <li><b>DJS S4DS, logistics committee</b>Worked on Extract 4.0 and Datahack 4.0.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <h2>Get in touch</h2>
+      <p>Email me about internships, jobs or projects.</p>
+      <p><a class="email" href="mailto:adnankhairullah2@gmail.com">adnankhairullah2@gmail.com</a></p>
+      <p class="links"><a href="https://www.linkedin.com/in/adnan-khairullah-964098360/">LinkedIn</a> <a href="https://github.com/Adnan-Khairullah">GitHub</a> <a href="assets/Adnan-Khairullah-Resume.pdf" download>Résumé (PDF)</a></p>
+    </section>
+  </main>
+</body>
+</html>

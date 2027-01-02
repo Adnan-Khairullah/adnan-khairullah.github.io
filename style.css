@@ -184,7 +184,7 @@ td { font-weight: 600; }
 .more { padding-top: clamp(4rem, 8vw, 6.5rem); }
 .more .facts { margin-top: 1.75rem; }
 .about { padding-top: clamp(4rem, 8vw, 6.5rem); }
-.columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 3rem; margin-top: 1.75rem; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 4rem; margin-top: 1.75rem; }
 .columns li { margin-top: 1rem; line-height: 1.45; color: var(--muted); }
 .columns b { display: block; font-weight: 600; color: var(--ink); }
 .contact { padding-block: clamp(4rem, 8vw, 6.5rem) clamp(4rem, 9vw, 7rem); }

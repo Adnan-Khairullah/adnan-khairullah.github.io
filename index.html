@@ -124,30 +124,28 @@
             <mask id="cut"><rect width="55" height="10" fill="url(#cells)"/></mask>
           </defs>
           <g mask="url(#cut)">
-            <!-- One square per transaction, filled top to bottom. Approve: 421 genuine, 9 fraud -->
-            <path class="ok" d="M0 0H43V1H42V10H0Z"/><path class="fraud" d="M42 1h1v9h-1z"/>
-            <!-- Monitor or verify: 22 genuine, 1 fraud -->
-            <path class="watch" d="M45 0h3v2h-1v8h-2z"/><path class="fraud" d="M47 2h1v1h-1z"/>
-            <!-- Manual review: 5 genuine, 42 fraud -->
-            <path class="review" d="M50 0h1v5h-1z"/><path class="fraud" d="M50 5h1V0h4v7h-1v3h-4z"/>
+            <!-- One square per transaction, filled top to bottom: approve, watch, then a person. Genuine first, fraud last -->
+            <path class="ok" d="M0 0h1v10h-1zM1 0h1v10h-1zM2 0h1v10h-1zM3 0h1v10h-1zM4 0h1v10h-1zM5 0h1v10h-1zM6 0h1v10h-1zM7 0h1v10h-1zM8 0h1v10h-1zM9 0h1v10h-1zM10 0h1v10h-1zM11 0h1v10h-1zM12 0h1v10h-1zM13 0h1v10h-1zM14 0h1v10h-1zM15 0h1v10h-1zM16 0h1v10h-1zM17 0h1v10h-1zM18 0h1v10h-1zM19 0h1v10h-1zM20 0h1v10h-1zM21 0h1v10h-1zM22 0h1v10h-1zM23 0h1v10h-1zM24 0h1v10h-1zM25 0h1v10h-1zM26 0h1v10h-1zM27 0h1v10h-1zM28 0h1v10h-1zM29 0h1v10h-1zM30 0h1v10h-1zM31 0h1v10h-1zM32 0h1v10h-1zM33 0h1v10h-1zM34 0h1v10h-1zM35 0h1v10h-1zM36 0h1v10h-1zM37 0h1v10h-1zM38 0h1v10h-1zM39 0h1v10h-1zM40 0h1v10h-1zM41 0h1v9h-1z"/><path class="fraud" d="M41 9h1v1h-1zM42 0h1v7h-1z"/>
+            <path class="watch" d="M45 0h1v10h-1zM46 0h1v10h-1zM47 0h1v4h-1z"/><path class="fraud" d="M47 4h1v2h-1z"/>
+            <path class="review" d="M50 0h1v5h-1z"/><path class="fraud" d="M50 5h1v5h-1zM51 0h1v10h-1zM52 0h1v10h-1zM53 0h1v10h-1zM54 0h1v7h-1z"/>
           </g>
         </svg>
         <div class="results">
           <table id="grid-table">
             <thead><tr><th scope="col">Decision</th><th scope="col">Transactions</th><th scope="col">Actual frauds</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><i class="ok"></i>Approve</th><td>430</td><td>9</td></tr>
-              <tr><th scope="row"><i class="watch"></i>Monitor or verify</th><td>23</td><td>1</td></tr>
-              <tr><th scope="row"><i class="review"></i>Send to a person</th><td>47</td><td>42</td></tr>
+              <tr><th scope="row"><i class="ok"></i>Approve</th><td>427</td><td>8</td></tr>
+              <tr><th scope="row"><i class="watch"></i>Monitor or verify</th><td>26</td><td>2</td></tr>
+              <tr><th scope="row"><i class="review"></i>Block or send to a person</th><td>47</td><td>42</td></tr>
             </tbody>
           </table>
-          <p><i class="fraud"></i>These squares are real frauds. 42 of the 52 were sent to a person and 9 slipped through. We put far more fraud in this test than the 0.17% in the full data, so there was enough to measure.</p>
+          <p><i class="fraud"></i>These squares are real frauds. 42 of the 52 were blocked or sent to a person, and 8 were approved by mistake. We put far more fraud in this test than the 0.17% in the full data, so there was enough to measure.</p>
         </div>
 
         <div class="facts">
           <div>
             <h3>What worked, and what didn't</h3>
-            <p>The quantum kernel model averaged 0.88 over five runs. The trained quantum circuit averaged 0.48 and missed most frauds, so combining the two barely helped.</p>
+            <p>The quantum kernel model averaged 0.88 over five runs. The trained quantum circuit averaged 0.48 and missed most frauds, so combining the two barely helped. A redesigned circuit later caught up with the kernel model.</p>
             <svg class="runs" viewBox="0 0 400 128" role="img" aria-label="PR-AUC in five runs. Quantum kernel: 0.84 to 0.90. Trained circuit: 0.44 to 0.53. Random guessing would score about 0.10.">
               <g class="axis"><path d="M10 100H390"/><path class="guess" d="M49.5 18V100"/></g>
               <text x="10" y="120">0</text><text x="390" y="120" text-anchor="end">1 is perfect</text><text x="55" y="14">Guessing</text>
@@ -158,13 +156,15 @@
               </g>
             </svg>
             <p class="note">Each dot is one run on credit card data in PennyLane. The score is PR-AUC, which suits rare events like fraud.</p>
+            <h3>Is quantum better here? No.</h3>
+            <p>With the same features and training data, ordinary models matched or beat the quantum ones. At the real fraud rate, the kernel model fell from 0.89 to 0.49. Small tests with extra fraud make a model look better than it is.</p>
           </div>
           <div>
             <h3>The team</h3>
-            <p>A fifth-semester project with Kashish Rathod, Eesha Patel and Meet Parmar, guided by Dr. Kriti Srivastava.</p>
+            <p>A college project with Kashish Rathod, Eesha Patel and Meet Parmar, guided by Dr. Kriti Srivastava. I built the two quantum models in Qiskit.</p>
             <h3>Built with</h3>
             <p>Python, PennyLane, Qiskit, scikit-learn and KernelSHAP.</p>
-            <p class="links"><a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection">Fraud project code on GitHub</a> <a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection/blob/main/docs/Technical_Report_Sem_V.pdf">Read the technical report</a></p>
+            <p class="links"><a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection">Fraud project code on GitHub</a> <a href="https://github.com/Adnan-Khairullah/Transparency-in-Quantum-Based-Fraud-Detection/blob/main/docs/Technical_Report_Sem_V.pdf">Read the Semester V report</a></p>
           </div>
         </div>
       </div>
@@ -173,6 +173,20 @@
     <section class="wrap more">
       <h2>Also built</h2>
       <div class="facts">
+        <div>
+          <h3>Reelax</h3>
+          <p>A private web app that turns an Instagram reel link into a step-by-step plan. An AI assistant then carries out the steps on my PC, but only after I approve each one.</p>
+          <p class="links"><a href="https://github.com/Adnan-Khairullah/reelax">Reelax code on GitHub</a></p>
+        </div>
+        <div>
+          <h3>Minecraft Optimizer</h3>
+          <p>A Windows tool that measures frame rate, tests settings and keeps what helps. It raised my frame rate while flying by about 40%, and every change can be undone.</p>
+          <p class="links"><a href="https://github.com/Adnan-Khairullah/minecraft-optimizer">Minecraft Optimizer code on GitHub</a></p>
+        </div>
+        <div>
+          <h3>Sourced</h3>
+          <p>A checker that compares the numbers in a report with its result files. On 30 made-up test reports it caught 90.5% of planted errors, with 2.9% false alarms.</p>
+        </div>
         <div>
           <h3>Re:Learn</h3>
           <p>An AI physics tutor made for a hackathon. It works out which idea a student has misunderstood, explains it, then checks that it's fixed before moving on. Teachers see which mistakes the class shares.</p>
@@ -198,10 +212,19 @@
         <div>
           <h3>Skills</h3>
           <ul>
-            <li><b>Languages</b>Python, Java, C, JavaScript</li>
-            <li><b>Machine learning and data</b>pandas, NumPy, scikit-learn, matplotlib, seaborn, Qiskit, SHAP</li>
-            <li><b>Web</b>Node.js, Express, React, MongoDB, Supabase, REST APIs</li>
-            <li><b>Tools</b>Git, GitHub, Jupyter, Google Colab, Streamlit</li>
+            <li><b>Languages</b>Python, JavaScript, SQL, C</li>
+            <li><b>Machine learning and data</b>scikit-learn, pandas, NumPy, SHAP, Qiskit, PennyLane, matplotlib, seaborn</li>
+            <li><b>Web</b>Node.js, Express, PostgreSQL (Supabase), REST APIs, HTML/CSS</li>
+            <li><b>Tools</b>Git, GitHub, Jupyter, Google Colab, Vercel</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certificates</h3>
+          <ul>
+            <li><b>AWS Academy Graduate: Cloud Architecting</b>AWS Academy, October 2026</li>
+            <li><b>MLOps and LLMOps</b>Board Infinity on Coursera, October 2026</li>
+            <li><b>CCNA: Introduction to Networks</b>Cisco, October 2026</li>
+            <li><b>Machine Learning in Production</b>DeepLearning.AI on Coursera, September 2026</li>
           </ul>
         </div>
         <div>
